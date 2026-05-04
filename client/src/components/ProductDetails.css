@@ -1,0 +1,40 @@
+.pd-container {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+}
+
+.pd-left img {
+  width: 400px;
+  border-radius: 10px;
+}
+
+.pd-right {
+  max-width: 400px;
+}
+
+.pd-right h1 {
+  margin-bottom: 10px;
+}
+
+.pd-right h2 {
+  color: #2e7d32;
+}
+
+.pd-qty {
+  margin: 15px 0;
+}
+
+.pd-qty input {
+  width: 60px;
+  padding: 5px;
+}
+
+.pd-btn {
+  padding: 10px 20px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

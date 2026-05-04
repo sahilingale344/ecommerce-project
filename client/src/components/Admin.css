@@ -1,0 +1,145 @@
+.admin {
+  font-family: Arial;
+  background: #f4f6f5;
+  min-height: 100vh;
+}
+
+/* HEADER */
+.admin-top {
+  background: #2e7d32;
+  color: white;
+  padding: 15px 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.admin-actions button {
+  padding: 8px 14px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.admin-actions button:first-child {
+  background: white;
+  color: #2e7d32;
+}
+
+.admin-actions button:last-child {
+  background: red;
+  color: white;
+}
+
+/* GRID */
+.admin-grid {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card-btns {
+  margin-top: 10px;
+}
+
+.card-btns button {
+  padding: 6px 10px;
+  border: none;
+  margin: 3px;
+  cursor: pointer;
+}
+
+.card-btns button:first-child {
+  background: blue;
+  color: white;
+}
+
+.card-btns button:last-child {
+  background: red;
+  color: white;
+}
+
+/* FORM */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form {
+  background: white;
+  padding: 20px;
+  width: 300px;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form input,
+.form textarea {
+  padding: 8px;
+  width: 100%;
+}
+
+.form-btns {
+  display: flex;
+  gap: 10px;
+}
+
+.form-btns button {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.form-btns button:first-child {
+  background: #2e7d32;
+  color: white;
+}
+
+.form-btns button:last-child {
+  background: red;
+  color: white;
+}
+
+.orders {
+  padding: 20px;
+}
+
+.order-card {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}

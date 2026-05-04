@@ -1,0 +1,65 @@
+.hero {
+  height: 320px;
+  background: linear-gradient(135deg, #a5d6a7, #2e7d32);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-text {
+  text-align: center;
+  animation: fade 0.5s ease-in-out;
+}
+
+.hero button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: white;
+  color: #2e7d32;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.2);
+  border: none;
+  color: white;
+  font-size: 30px;
+  padding: 5px 12px;
+  cursor: pointer;
+}
+
+.left { left: 10px; }
+.right { right: 10px; }
+
+.dots {
+  position: absolute;
+  bottom: 15px;
+}
+
+.dot {
+  height: 8px;
+  width: 8px;
+  background: white;
+  margin: 0 4px;
+  display: inline-block;
+  border-radius: 50%;
+  opacity: 0.5;
+  cursor: pointer;
+}
+
+.dot.active {
+  opacity: 1;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

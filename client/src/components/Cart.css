@@ -1,0 +1,56 @@
+.cart-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 999;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.cart-panel {
+  width: 350px;
+  height: 100%;
+  background: white;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.cart-header {
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+}
+
+/* 🔥 Scroll area */
+.cart-items {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+.cart-item {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+/* 🔥 Sticky footer */
+.cart-footer {
+  padding: 15px;
+  border-top: 1px solid #ddd;
+  background: white;
+}
+
+.checkout-btn {
+  width: 100%;
+  padding: 10px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+}

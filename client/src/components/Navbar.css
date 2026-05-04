@@ -1,0 +1,22 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #2e7d32;
+  color: white;
+}
+
+.search {
+  width: 40%;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+}
